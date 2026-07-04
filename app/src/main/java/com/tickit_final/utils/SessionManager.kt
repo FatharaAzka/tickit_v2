@@ -4,46 +4,89 @@ import android.content.Context
 
 class SessionManager(context: Context) {
 
-    private val pref =
-        context.getSharedPreferences("tickit_session", Context.MODE_PRIVATE)
-
     companion object {
-        private const val KEY_IS_LOGIN = "is_login"
+
+        private const val PREF_NAME = "tickit_session"
+
+        private const val KEY_LOGIN = "is_login"
+
         private const val KEY_USER_ID = "user_id"
-        private const val KEY_USER_NAME = "user_name"
-        private const val KEY_USER_EMAIL = "user_email"
+
+        private const val KEY_NAME = "name"
+
+        private const val KEY_EMAIL = "email"
+
     }
+
+    private val pref = context.getSharedPreferences(
+        PREF_NAME,
+        Context.MODE_PRIVATE
+    )
+
+    /**
+     * Save Login
+     */
 
     fun saveLogin(
+
         userId: Long,
-        fullName: String,
+
+        name: String,
+
         email: String
+
     ) {
+
         pref.edit()
-            .putBoolean(KEY_IS_LOGIN, true)
+
+            .putBoolean(KEY_LOGIN, true)
+
             .putLong(KEY_USER_ID, userId)
-            .putString(KEY_USER_NAME, fullName)
-            .putString(KEY_USER_EMAIL, email)
+
+            .putString(KEY_NAME, name)
+
+            .putString(KEY_EMAIL, email)
+
             .apply()
+
     }
 
-    fun isLogin(): Boolean {
-        return pref.getBoolean(KEY_IS_LOGIN, false)
+    /**
+     * Logout
+     */
+
+    fun logout() {
+
+        pref.edit().clear().apply()
+
+    }
+
+    /**
+     * Getter
+     */
+
+    fun isLoggedIn(): Boolean {
+
+        return pref.getBoolean(KEY_LOGIN, false)
+
     }
 
     fun getUserId(): Long {
+
         return pref.getLong(KEY_USER_ID, -1)
+
     }
 
     fun getUserName(): String {
-        return pref.getString(KEY_USER_NAME, "") ?: ""
+
+        return pref.getString(KEY_NAME, "") ?: ""
+
     }
 
-    fun getUserEmail(): String {
-        return pref.getString(KEY_USER_EMAIL, "") ?: ""
+    fun getEmail(): String {
+
+        return pref.getString(KEY_EMAIL, "") ?: ""
+
     }
 
-    fun logout() {
-        pref.edit().clear().apply()
-    }
 }

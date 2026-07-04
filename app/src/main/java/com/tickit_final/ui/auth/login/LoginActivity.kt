@@ -56,7 +56,6 @@ class LoginActivity : AppCompatActivity() {
         }
 
         binding.tvRegister.setOnClickListener {
-
             startActivity(
                 Intent(
                     this,

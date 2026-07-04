@@ -11,6 +11,7 @@ import androidx.lifecycle.ViewModelProvider
 import com.google.android.material.snackbar.Snackbar
 import com.tickit_final.data.local.entity.Task
 import com.tickit_final.databinding.ActivityAddTaskBinding
+import com.tickit_final.utils.SessionManager
 import com.tickit_final.viewmodel.TaskViewModel
 import java.text.SimpleDateFormat
 import java.util.Calendar
@@ -23,7 +24,10 @@ class AddTaskActivity : AppCompatActivity() {
 
     private val calendar = Calendar.getInstance()
 
-    private val currentUserId = 1L
+    private lateinit var session: SessionManager
+
+    private val currentUserId: Long
+        get() = session.getUserId()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

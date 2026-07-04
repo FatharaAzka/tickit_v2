@@ -12,6 +12,30 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.TickitFinal">
         <activity
+            android:name=".ui.profile.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.statistics.StatisticsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.habit.HabitActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.habit.EditHabitActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.habit.AddHabitActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.goal.EditGoalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.goal.AddGoalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.goal.GoalActivity"
+            android:exported="false" />
+        <activity
             android:name=".ui.task.EditTaskActivity"
             android:exported="false" />
         <activity

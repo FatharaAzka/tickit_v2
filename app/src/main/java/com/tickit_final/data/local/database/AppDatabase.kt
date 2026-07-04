@@ -6,21 +6,29 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import com.tickit_final.data.local.dao.TaskDao
 import com.tickit_final.data.local.dao.UserDao
+import com.tickit_final.data.local.dao.GoalDao
+import com.tickit_final.data.local.dao.HabitDao
 import com.tickit_final.data.local.entity.User
 import com.tickit_final.data.local.entity.Task
+import com.tickit_final.data.local.entity.Goal
+import com.tickit_final.data.local.entity.Habit
 
 @Database(
     entities = [
         User::class,
-        Task::class
+        Task::class,
+        Goal::class,
+        Habit::class
     ],
-    version = 2,
+    version = 4,
     exportSchema = false
 )
 abstract class AppDatabase : RoomDatabase() {
 
     abstract fun userDao(): UserDao
     abstract fun taskDao(): TaskDao
+    abstract fun goalDao(): GoalDao
+    abstract fun habitDao(): HabitDao
 
     companion object {
 

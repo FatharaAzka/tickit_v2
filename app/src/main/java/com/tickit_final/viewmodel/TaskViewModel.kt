@@ -7,7 +7,9 @@ import androidx.lifecycle.viewModelScope
 import com.tickit_final.data.local.database.AppDatabase
 import com.tickit_final.data.local.entity.Task
 import com.tickit_final.data.repository.TaskRepository
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 class TaskViewModel(application: Application) : AndroidViewModel(application) {
 
@@ -26,19 +28,19 @@ class TaskViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     fun insert(task: Task) {
-        viewModelScope.launch {
+        viewModelScope.launch(Dispatchers.IO) {
             repository.insert(task)
         }
     }
 
     fun update(task: Task) {
-        viewModelScope.launch {
+        viewModelScope.launch(Dispatchers.IO) {
             repository.update(task)
         }
     }
 
     fun delete(task: Task) {
-        viewModelScope.launch {
+        viewModelScope.launch(Dispatchers.IO) {
             repository.delete(task)
         }
     }
@@ -48,8 +50,19 @@ class TaskViewModel(application: Application) : AndroidViewModel(application) {
         onResult: (Task?) -> Unit
     ) {
         viewModelScope.launch {
-            val task = repository.getTask(id)
+            val task = withContext(Dispatchers.IO) {
+                repository.getTask(id)
+            }
             onResult(task)
         }
     }
+
+    fun getTotalTask(userId: Long) =
+        repository.getTotalTask(userId)
+
+    fun getCompletedTask(userId: Long) =
+        repository.getCompletedTask(userId)
+
+    fun getRemainingTask(userId: Long) =
+        repository.getRemainingTask(userId)
 }

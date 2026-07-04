@@ -22,4 +22,13 @@ class TaskRepository(
 
     suspend fun getTask(id: Long): Task? =
         dao.getTask(id)
+
+    fun getTotalTask(userId: Long) =
+        dao.getTotalTask(userId)
+
+    fun getCompletedTask(userId: Long) =
+        dao.getCompletedTask(userId)
+
+    fun getRemainingTask(userId: Long) =
+        dao.getRemainingTask(userId)
 }

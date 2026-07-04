@@ -31,4 +31,27 @@ interface TaskDao {
     """)
     suspend fun getTask(id: Long): Task?
 
+    @Query("""
+        SELECT COUNT(*)
+        FROM tasks
+        WHERE user_id = :userId
+    """)
+    fun getTotalTask(userId: Long): LiveData<Int>
+
+    @Query("""
+        SELECT COUNT(*)
+        FROM tasks
+        WHERE user_id = :userId
+        AND isCompleted = 1
+    """)
+    fun getCompletedTask(userId: Long): LiveData<Int>
+
+    @Query("""
+        SELECT COUNT(*)
+        FROM tasks
+        WHERE user_id = :userId
+        AND isCompleted = 0
+    """)
+    fun getRemainingTask(userId: Long): LiveData<Int>
+
 }

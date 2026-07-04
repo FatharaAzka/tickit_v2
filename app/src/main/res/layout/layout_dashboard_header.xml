@@ -81,7 +81,7 @@
 
     <!-- Notification -->
 
-    <com.google.android.material.card.MaterialCardView
+    <!-- <com.google.android.material.card.MaterialCardView
 
         android:id="@+id/cardNotification"
 
@@ -111,7 +111,7 @@
 
             android:tint="@color/text_primary"/>
 
-    </com.google.android.material.card.MaterialCardView>
+    </com.google.android.material.card.MaterialCardView> -->
 
     <!-- Productivity Card -->
 
@@ -155,7 +155,7 @@
 
                 android:layout_height="wrap_content"
 
-                android:text="Produktivitasmu naik 12%"
+                android:text="Tetap semangat hari ini!"
 
                 android:textColor="@android:color/white"
 
@@ -177,7 +177,7 @@
 
                 android:layout_marginTop="10dp"
 
-                android:text="Kamu telah menyelesaikan 8 tugas minggu ini. Terus semangat!"
+                android:text="Setiap langkah kecil membawamu lebih dekat pada tujuan."
 
                 android:textColor="#E8E8FF"
 
