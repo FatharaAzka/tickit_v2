@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+
+    app:cardBackgroundColor="@android:color/white"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="1dp"
+    app:strokeColor="#EAEAEA"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <!-- Checkbox -->
+
+        <CheckBox
+            android:id="@+id/cbGoal"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            app:buttonTint="@color/primary"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <!-- Title -->
+
+        <TextView
+            android:id="@+id/tvGoalTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:text="Menjadi Android Developer"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/cbGoal"
+            app:layout_constraintTop_toTopOf="@id/cbGoal"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Description -->
+
+        <TextView
+            android:id="@+id/tvGoalDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Menguasai Android Native sebelum akhir tahun."
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            app:layout_constraintStart_toStartOf="@id/tvGoalTitle"
+            app:layout_constraintTop_toBottomOf="@id/tvGoalTitle"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Label -->
+
+        <TextView
+            android:id="@+id/tvProgressLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Progress"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            app:layout_constraintStart_toStartOf="@id/tvGoalTitle"
+            app:layout_constraintTop_toBottomOf="@id/tvGoalDescription"/>
+
+        <!-- Progress -->
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progressIndicator"
+            android:layout_width="0dp"
+            android:layout_height="10dp"
+            android:layout_marginTop="10dp"
+            android:max="100"
+            android:progress="70"
+
+            app:trackThickness="10dp"
+            app:trackCornerRadius="5dp"
+
+            app:layout_constraintStart_toStartOf="@id/tvGoalTitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvProgressLabel"/>
+
+        <!-- Calendar -->
+
+        <ImageView
+            android:id="@+id/imgCalendar"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_marginTop="18dp"
+            android:src="@drawable/ic_calendar_today"
+            android:tint="@color/text_secondary"
+
+            app:layout_constraintStart_toStartOf="@id/tvGoalTitle"
+            app:layout_constraintTop_toBottomOf="@id/progressIndicator"/>
+
+        <!-- Deadline -->
+
+        <TextView
+            android:id="@+id/tvDeadline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:text="31 Des 2026"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+
+            app:layout_constraintStart_toEndOf="@id/imgCalendar"
+            app:layout_constraintTop_toTopOf="@id/imgCalendar"
+            app:layout_constraintBottom_toBottomOf="@id/imgCalendar"/>
+
+        <!-- Progress Text -->
+
+        <TextView
+            android:id="@+id/tvProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="70%"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:textSize="14sp"
+
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/imgCalendar"
+            app:layout_constraintBottom_toBottomOf="@id/imgCalendar"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
