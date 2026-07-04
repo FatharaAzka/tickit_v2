@@ -1,3 +1,71 @@
 <resources>
-    <string name="app_name">Tickit Final</string>
+
+    <string name="app_name">Tickit</string>
+
+    <!-- Splash -->
+
+    <string name="app_tagline">
+        Kelola tugas, target, dan kebiasaanmu dengan lebih mudah.
+    </string>
+
+    <!-- Authentication -->
+
+    <string name="welcome_back">Selamat Datang</string>
+
+    <string name="login">Masuk</string>
+
+    <string name="register">Daftar</string>
+
+    <string name="email">Email</string>
+
+    <string name="password">Kata Sandi</string>
+
+    <string name="confirm_password">Konfirmasi Kata Sandi</string>
+
+    <string name="forgot_password">Lupa Kata Sandi?</string>
+
+    <!-- Dashboard -->
+
+    <string name="dashboard">Beranda</string>
+
+    <string name="tasks">Tugas</string>
+
+    <string name="goals">Target</string>
+
+    <string name="habits">Kebiasaan</string>
+
+    <string name="statistics">Statistik</string>
+
+    <string name="profile">Profil</string>
+
+    <!-- General -->
+
+    <string name="save">Simpan</string>
+
+    <string name="cancel">Batal</string>
+
+    <string name="delete">Hapus</string>
+
+    <string name="edit">Ubah</string>
+
+    <string name="add">Tambah</string>
+
+    <string name="search">Cari</string>
+
+    <string name="completed">Selesai</string>
+
+    <string name="pending">Belum Selesai</string>
+
+    <string name="good_morning">Good Morning 👋</string>
+
+    <string name="today_progress">Today\'s Progress</string>
+
+    <string name="task">Task</string>
+
+    <string name="goal">Goal</string>
+
+    <string name="progress">Progress</string>
+
+    <string name="notification">Notification</string>
+
 </resources>

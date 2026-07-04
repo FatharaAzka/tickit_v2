@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.tickitfinal"
+    namespace = "com.tickit_final"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -56,4 +56,5 @@ dependencies {
     implementation(libs.androidx.lifecycle.livedata.ktx)
 
     implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.google.flexbox)
 }

@@ -1,4 +1,4 @@
-package com.example.tickitfinal
+package com.tickit_final.tickit_final
 
 import org.junit.Test
 
