@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="TextAppearance.Tickit" parent="TextAppearance.Material3.BodyMedium" />
+
+    <!-- Display -->
+
+    <style name="TextAppearance.Tickit.DisplayLarge">
+        <item name="android:fontFamily">@font/plus_jakartasans_extra_bold</item>
+        <item name="android:textSize">42sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Tickit.DisplayMedium">
+        <item name="android:fontFamily">@font/plus_jakartasans_bold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Tickit.DisplaySmall">
+        <item name="android:fontFamily">@font/plus_jakartasans_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Heading -->
+
+    <style name="TextAppearance.Tickit.H1">
+        <item name="android:fontFamily">@font/plus_jakartasans_bold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Tickit.H2">
+        <item name="android:fontFamily">@font/plus_jakartasans_semi_bold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Body -->
+
+    <style name="TextAppearance.Tickit.BodyLarge">
+        <item name="android:fontFamily">@font/plus_jakartasans_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Tickit.BodyMedium">
+        <item name="android:fontFamily">@font/plus_jakartasans_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Tickit.BodySmall">
+        <item name="android:fontFamily">@font/plus_jakartasans_regular</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <!-- Label -->
+
+    <style name="TextAppearance.Tickit.Label">
+        <item name="android:fontFamily">@font/plus_jakartasans_semi_bold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+</resources>

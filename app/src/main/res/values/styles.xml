@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Widget.Tickit.Button" parent="Widget.Material3.Button" />
+
+    <!-- Primary Button -->
+
+    <style name="Widget.Tickit.Button.Primary">
+        <item name="android:backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Secondary Button -->
+
+    <style name="Widget.Tickit.Button.Secondary">
+        <item name="android:backgroundTint">@color/primary_light</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+    </style>
+
+</resources>

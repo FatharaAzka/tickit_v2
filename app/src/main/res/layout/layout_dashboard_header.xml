@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="220dp"
+
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:paddingTop="20dp">
+
+    <!-- Profile -->
+
+    <com.google.android.material.imageview.ShapeableImageView
+
+        android:id="@+id/imgProfile"
+
+        android:layout_width="54dp"
+        android:layout_height="54dp"
+
+        android:src="@drawable/ic_person"
+        android:tint="@color/primary"
+
+        android:scaleType="centerCrop"
+
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"
+
+        app:strokeColor="@color/primary"
+
+        app:strokeWidth="2dp"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <!-- Greeting -->
+
+    <TextView
+
+        android:id="@+id/tvGreeting"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:text="Selamat pagi,"
+
+        android:textColor="@color/text_secondary"
+
+        android:textSize="13sp"
+
+        app:layout_constraintStart_toEndOf="@id/imgProfile"
+
+        app:layout_constraintTop_toTopOf="@id/imgProfile"
+
+        android:layout_marginStart="12dp"/>
+
+    <!-- Username -->
+
+    <TextView
+
+        android:id="@+id/tvName"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:text="Halo, Azka 👋"
+
+        android:textStyle="bold"
+
+        android:textColor="@color/text_primary"
+
+        android:textSize="18sp"
+
+        app:layout_constraintStart_toStartOf="@id/tvGreeting"
+
+        app:layout_constraintTop_toBottomOf="@id/tvGreeting"/>
+
+    <!-- Notification -->
+
+    <com.google.android.material.card.MaterialCardView
+
+        android:id="@+id/cardNotification"
+
+        android:layout_width="52dp"
+
+        android:layout_height="52dp"
+
+        app:cardCornerRadius="26dp"
+
+        app:cardBackgroundColor="#F2F4FA"
+
+        app:cardElevation="0dp"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintTop_toTopOf="@id/imgProfile">
+
+        <ImageView
+
+            android:layout_width="22dp"
+
+            android:layout_height="22dp"
+
+            android:layout_gravity="center"
+
+            android:src="@drawable/ic_notifications"
+
+            android:tint="@color/text_primary"/>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Productivity Card -->
+
+    <com.google.android.material.card.MaterialCardView
+
+        android:id="@+id/cardProductivity"
+
+        android:layout_width="0dp"
+
+        android:layout_height="130dp"
+
+        android:layout_marginTop="24dp"
+
+        app:cardCornerRadius="18dp"
+
+        app:cardElevation="0dp"
+
+        app:cardBackgroundColor="@android:color/transparent"
+
+        app:layout_constraintTop_toBottomOf="@id/imgProfile"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:background="@drawable/bg_dashboard_header"
+
+            android:padding="22dp">
+
+            <TextView
+
+                android:id="@+id/tvProductivity"
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="Produktivitasmu naik 12%"
+
+                android:textColor="@android:color/white"
+
+                android:textStyle="bold"
+
+                android:textSize="18sp"
+
+                app:layout_constraintTop_toTopOf="parent"
+
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+
+                android:id="@+id/tvSubtitle"
+
+                android:layout_width="0dp"
+
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="10dp"
+
+                android:text="Kamu telah menyelesaikan 8 tugas minggu ini. Terus semangat!"
+
+                android:textColor="#E8E8FF"
+
+                android:textSize="14sp"
+
+                app:layout_constraintTop_toBottomOf="@id/tvProductivity"
+
+                app:layout_constraintStart_toStartOf="parent"
+
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
